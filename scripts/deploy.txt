@@ -1,0 +1,78 @@
+Compiled 4 Solidity files successfully (evm target: cancun).
+🚀 Starting ARBToken deployment...
+
+📋 Deployment Configuration:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Network:        sepolia
+Deployer:       0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd
+Token Type:     FHE_Pub_TotalSupply (1)
+Minter:         0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd
+💰 Deployer Balance: 1.328755080253572106 ETH
+
+📝 Deploying ARBToken contract...
+✅ ARBToken deployed to: 0xd9213875069bc7b9221ad7ea963ca303618c52d2
+
+⏳ Waiting for confirmations...
+🔍 Verifying deployment...
+
+📊 Token Information:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Name:           Arbitrum Token
+Symbol:         ARB
+Decimals:       6
+Token Type:     FHE_Pub_TotalSupply
+Owner:          0xbCd60dDE966E11f2379000b3D6B7EDe121cc2cBd
+Minter:         0xbCd60dDE966E11f2379000b3D6B7EDe121cc2cBd
+Total Supply:   0 (public)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💾 Deployment Info:
+{
+  "network": "sepolia",
+  "contractAddress": "0xd9213875069bc7b9221ad7ea963ca303618c52d2",
+  "deployer": "0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd",
+  "tokenType": "FHE_Pub_TotalSupply",
+  "name": "Arbitrum Token",
+  "symbol": "ARB",
+  "decimals": 6,
+  "owner": "0xbCd60dDE966E11f2379000b3D6B7EDe121cc2cBd",
+  "minter": "0xbCd60dDE966E11f2379000b3D6B7EDe121cc2cBd",
+  "totalSupply": "0",
+  "deploymentTime": "2026-02-12T02:08:31.375Z"
+}
+
+✨ Deployment completed successfully!
+
+📝 Next Steps:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• FHE Mode: Use encrypted operations
+• Mint tokens: arbToken.mint(recipient, amount)
+• Transfer tokens: arbToken.transfer(recipient, encryptedAmount, proof)
+• Verify on Etherscan:
+  npx hardhat verify --network sepolia 0xd9213875069bc7b9221ad7ea963ca303618c52d2 1 0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+
+🚀 Starting PrivacyTokenBridge deployment...
+
+📋 Deployment Configuration:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Network:        sepolia
+Deployer:       0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd
+💰 Deployer Balance: 1.313042666198812681 ETH
+
+📝 Deploying PrivacyTokenBridge...
+✅ PrivacyTokenBridge deployed to: 0xd219043cd7ed766efd34ad5e2c3604e374ddf6fe
+
+⏳ Waiting for confirmations...
+
+💾 Deployment Info:
+{
+  "network": "sepolia",
+  "contractAddress": "0xd219043cd7ed766efd34ad5e2c3604e374ddf6fe",
+  "deployer": "0xbcd60dde966e11f2379000b3d6b7ede121cc2cbd",
+  "deploymentTime": "2026-02-12T11:02:54.621Z"
+}
+
+✨ Bridge deployment completed!
